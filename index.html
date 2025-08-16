@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mude Bem • Mudanças, Fretes e Montagem</title>
+    <meta name="description" content="Mude Bem: mudanças residenciais e comerciais, fretes rápidos e serviço de montagem. Peça orçamento no WhatsApp." />
+    <meta name="theme-color" content="#C6A362" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+      :root {
+        --bg: #FDFBF8;
+        --card: #FFFFFF;
+        --muted: #6B7280;
+        --text: #1E293B;
+        --brand: #C6A362;
+        --brand-2: #D9B87A;
+        --radius: 16px;
+        --shadow: 0 4px 20px rgba(0,0,0,.06);
+      }
+      body { margin:0; font-family: Inter, sans-serif; color: var(--text); background: var(--bg); }
+      a { color: inherit; text-decoration: none; }
+
+      header { background: #fff; border-bottom:1px solid #ddd; position:sticky; top:0; }
+      .nav-inner { max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:12px 20px; }
+      .brand { font-weight:800; font-size:20px; color:var(--brand); }
+      .links a { margin-left:16px; font-weight:600; color:var(--text); }
+
+      .hero { max-width:1100px; margin:0 auto; padding:60px 20px; text-align:center; }
+      .hero h1 { font-size:36px; margin-bottom:16px; }
+      .hero p { color:var(--muted); margin-bottom:24px; }
+      .btn { display:inline-block; padding:12px 20px; border-radius:var(--radius); background:var(--brand); color:#fff; font-weight:600; }
+      .btn:hover { background:var(--brand-2); }
+
+      section { max-width:1100px; margin:0 auto; padding:60px 20px; }
+      .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; }
+      .card { background:var(--card); padding:20px; border-radius:var(--radius); border:1px solid #eee; box-shadow:var(--shadow); text-align:center; }
+      .card h3 { margin-top:10px; color:var(--brand); font-size:18px; }
+      .card p { color:var(--muted); font-size:14px; }
+      .icon { width:60px; height:60px; margin:0 auto 10px; }
+      .icon svg { width:100%; height:100%; }
+
+      footer { background:#fff; border-top:1px solid #ddd; text-align:center; padding:20px; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <a href="#top" class="brand" aria-label="Mude Bem, ir para o topo">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Mude Bem</span>
+        </a>
+        <nav class="links" aria-label="Navegação principal">
+          <a href="#servicos">Serviços</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#contato">Contato</a>
+          <a class="btn primary" id="wpp-nav" href="#" data-wpp data-service="Orçamento geral">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+      <section class="hero" aria-label="Apresentação">
+        <div>
+          <h1>Seu próximo passo, <span style="background: linear-gradient(135deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent;">bem</span> mais fácil.</h1>
+          <p>Somos especialistas em <strong>mudanças</strong>, <strong>fretes rápidos</strong> e <strong>montagem</strong> de móveis. Atendimento ágil, preço justo e cuidado de ponta a ponta.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#" data-wpp data-service="Mudança residencial">Pedir orçamento</a>
+            <a class="btn" href="#servicos">Ver serviços</a>
+          </div>
+          <p class="note">Atendemos Porto Alegre e região metropolitana. Segunda a sábado, 8h–19h.</p>
+        </div>
+      </section>
+
+      <section id="servicos" aria-label="Serviços">
+        <h2 class="section-title">Serviços</h2>
+        <p class="section-sub">Escolha o que precisa e chame no WhatsApp.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V6a2 2 0 0 1 2-2h8v12H3z"></path><path d="M13 8h5l3 4v4h-8V8z"></path><circle cx="7.5" cy="18" r="2"></circle><circle cx="17.5" cy="18" r="2"></circle></svg>
+            </div>
+            <h3>Mudanças</h3>
+            <p>Residenciais e comerciais, locais e intermunicipais. Embalagem e proteção inclusas sob demanda.</p>
+            <div class="actions">
+              <a class="btn" href="#" data-wpp data-service="Mudança residencial">Orçamento</a>
+              <a class="btn" href="#como-funciona">Como funciona</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"></path><path d="M3.3 7.3 12 12l8.7-4.7"></path><path d="M12 22V12"></path></svg>
+            </div>
+            <h3>Fretes</h3>
+            <p>Coletas e entregas rápidas com rastreio de etapa e confirmação de recebimento.</p>
+            <div class="actions">
+              <a class="btn" href="#" data-wpp data-service="Frete rápido">Orçamento</a>
+              <a class="btn" href="#contato">Contato</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 1 0-5.4 5.4l9 9 2.7-2.7-9-9z"></path><path d="M8 8l3 3"></path></svg>
+            </div>
+            <h3>Montagem</h3>
+            <p>Montagem e desmontagem de móveis, nivelamento e fixação segura.</p>
+            <div class="actions">
+              <a class="btn" href="#" data-wpp data-service="Montagem de móveis">Orçamento</a>
+              <a class="btn" href="#contato">Contato</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="como-funciona" aria-label="Como funciona">
+        <h2 class="section-title">Como funciona</h2>
+        <p class="section-sub">Processo simples, do seu jeito.</p>
+        <div class="grid steps">
+          <div class="step">
+            <h4>1. Solicite pelo WhatsApp</h4>
+            <p>Envie origem, destino, lista de items e fotos (se tiver). Respondemos rápido.</p>
+          </div>
+          <div class="step">
+            <h4>2. Agendamento</h4>
+            <p>Fechamos data e horário. Orientamos sobre embalagem e preparos.</p>
+          </div>
+          <div class="step">
+            <h4>3. Execução</h4>
+            <p>Carga protegida, equipe pontual e checagem final no destino.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" aria-label="Contato">
+        <div class="cta-block">
+          <h2 class="section-title" style="margin-bottom: 6px;">Fale com a Mude Bem</h2>
+          <p class="section-sub" style="margin-bottom: 18px;">Orçamento sem compromisso.</p>
+          <div class="cta-row" style="justify-content:center;">
+            <a class="btn primary" href="#" data-wpp data-service="Orçamento geral">Chamar no WhatsApp</a>
+            <a class="btn" id="insta-link" href="#" target="_blank" rel="noreferrer">Instagram</a>
+            <a class="btn" id="fb-link" href="#" target="_blank" rel="noreferrer">Facebook</a>
+          </div>
+          <p class="note" style="margin-top:12px;">Atendimento: Seg–Sáb, 8h–19h • Porto Alegre e região</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap" style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+        <small>© <span id="year"></span> Mude Bem. Todos os direitos reservados.</small>
+        <div class="social" aria-label="Redes sociais">
+          <a id="wpp-foot" href="#" data-wpp data-service="Orçamento geral" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 3.5A11.5 11.5 0 1 1 4 20l-2 5 5-2a11.5 11.5 0 0 0 13.5-19.5z" stroke="none"></path><path d="M16.5 13.5c-.5 1.5-3 0-4.5-1.5S9 8.5 10.5 8c.5-.2 1-.1 1.3.2l.9 1"/></svg>
+          </a>
+          <a id="insta-foot" href="#" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2"/></svg>
+          </a>
+          <a id="fb-foot" href="#" target="_blank" rel="noreferrer" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const WPP_NUM = "+5551998238782"; // TODO: troque pelo seu número
+      const IG_URL = "https://instagram.com/seu_usuario";
+      const FB_URL = "https://www.facebook.com/mudebem";
+
+      function wppLink(service) {
+        const base = `Olá! Vim pelo site da Mude Bem e gostaria de um orçamento. Serviço: ${service}.`;
+        const text = encodeURIComponent(base);
+        return `https://wa.me/${WPP_NUM}?text=${text}`;
+      }
+
+      function attachWhatsAppHandlers() {
+        const nodes = document.querySelectorAll('[data-wpp]');
+        nodes.forEach(n => {
+          n.setAttribute('href', wppLink(n.getAttribute('data-service') || 'Contato'));
+          n.setAttribute('target', '_blank');
+          n.setAttribute('rel', 'noreferrer');
+        });
+      }
+
+      function setSocialLinks() {
+        const ig = document.getElementById('insta-link');
+        const fb = document.getElementById('fb-link');
+        const igf = document.getElementById('insta-foot');
+        const fbf = document.getElementById('fb-foot');
+        if (ig) ig.href = IG_URL;
+        if (fb) fb.href = FB_URL;
+        if (igf) igf.href = IG_URL;
+        if (fbf) fbf.href = FB_URL;
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+      attachWhatsAppHandlers();
+      setSocialLinks();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Mude Bem",
+        "areaServed": "Porto Alegre e região metropolitana",
+        "telephone": "+55 51 99823-8782",
+        "url": "https://example.com",
+        "sameAs": ["https://instagram.com/seu_usuario", "https://www.facebook.com/mudebem"]
+      }
+    </script>
+  </body>
+</html>
